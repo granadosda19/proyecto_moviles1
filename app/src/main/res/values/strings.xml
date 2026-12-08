@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">CriKriDa</string>
+    <string name="brand_tagline">Plataforma de gestión tecnológica</string>
+
+    <string name="login_card_title">Acceso seguro</string>
+    <string name="login_subtitle">Ingresa con tu cuenta para continuar</string>
+    <string name="login_username_label">Correo electrónico</string>
+    <string name="login_password_label">Contraseña</string>
+    <string name="login_show_password">Mostrar</string>
+    <string name="login_hide_password">Ocultar</string>
+    <string name="login_button">Ingresar</string>
+    <string name="login_footer">CriKriDa · Tecnología al alcance de todos</string>
+    <string name="login_username_required">Ingrese el correo electrónico</string>
+    <string name="login_password_required">Ingrese la contraseña</string>
+    <string name="login_invalid_credentials">Correo o contraseña incorrectos</string>
+
+    <string name="logout_button">Salir</string>
+
+    <string name="customers_panel">PANEL DE CONTROL</string>
+    <string name="customers_title">Clientes</string>
+    <string name="customers_total">TOTAL</string>
+    <string name="customers_active">ACTIVOS</string>
+    <string name="customers_empty">Aún no hay clientes registrados</string>
+    <string name="customers_empty_hint">Agrega el primero para comenzar</string>
+    <string name="customer_add_button">Nuevo cliente</string>
+    <string name="customer_edit_button">Editar</string>
+    <string name="customer_delete_button">Eliminar</string>
+    <string name="customer_status_active">ACTIVO</string>
+    <string name="customer_status_inactive">INACTIVO</string>
+
+    <string name="customer_form_title_new">Nuevo cliente</string>
+    <string name="customer_form_title_edit">Editar cliente</string>
+    <string name="customer_name_label">Nombre</string>
+    <string name="customer_phone_label">Teléfono</string>
+    <string name="customer_email_label">Correo electrónico</string>
+    <string name="customer_address_label">Dirección</string>
+    <string name="customer_active_label">Cliente activo</string>
+    <string name="customer_save">Guardar</string>
+    <string name="customer_cancel">Cancelar</string>
+
+    <string name="customer_name_required">Ingrese el nombre</string>
+    <string name="customer_email_required">Ingrese el correo electrónico</string>
+    <string name="customer_email_invalid">El correo electrónico no es válido</string>
+
+    <string name="customer_delete_title">Eliminar cliente</string>
+    <string name="customer_delete_message">¿Desea eliminar a %1$s?</string>
+    <string name="customer_delete_confirm">Eliminar</string>
+</resources>
